@@ -1,0 +1,45 @@
+{
+  "classes": [
+    "Avulsion fracture",
+    "Comminuted fracture",
+    "Compression-Crush fracture",
+    "Fracture Dislocation",
+    "Greenstick fracture",
+    "Hairline Fracture",
+    "Impacted fracture",
+    "Intra-articular fracture",
+    "Longitudinal fracture",
+    "Oblique fracture",
+    "Pathological fracture",
+    "Spiral Fracture"
+  ],
+  "num_classes": 12,
+  "class_to_idx": {
+    "Avulsion fracture": 0,
+    "Comminuted fracture": 1,
+    "Compression-Crush fracture": 2,
+    "Fracture Dislocation": 3,
+    "Greenstick fracture": 4,
+    "Hairline Fracture": 5,
+    "Impacted fracture": 6,
+    "Intra-articular fracture": 7,
+    "Longitudinal fracture": 8,
+    "Oblique fracture": 9,
+    "Pathological fracture": 10,
+    "Spiral Fracture": 11
+  },
+  "idx_to_class": {
+    "0": "Avulsion fracture",
+    "1": "Comminuted fracture",
+    "2": "Compression-Crush fracture",
+    "3": "Fracture Dislocation",
+    "4": "Greenstick fracture",
+    "5": "Hairline Fracture",
+    "6": "Impacted fracture",
+    "7": "Intra-articular fracture",
+    "8": "Longitudinal fracture",
+    "9": "Oblique fracture",
+    "10": "Pathological fracture",
+    "11": "Spiral Fracture"
+  }
+}

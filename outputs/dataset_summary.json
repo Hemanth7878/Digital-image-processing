@@ -1,0 +1,441 @@
+{
+  "exists": true,
+  "root": "C:\\Users\\V HEMANTHKUMAR\\Desktop\\Dip\\Dataset",
+  "structure_mode": "presplit",
+  "splits_found": [
+    "test",
+    "train"
+  ],
+  "classes": [
+    "Avulsion fracture",
+    "Comminuted fracture",
+    "Compression-Crush fracture",
+    "Fracture Dislocation",
+    "Greenstick fracture",
+    "Hairline Fracture",
+    "Impacted fracture",
+    "Intra-articular fracture",
+    "Longitudinal fracture",
+    "Oblique fracture",
+    "Pathological fracture",
+    "Spiral Fracture"
+  ],
+  "num_classes": 12,
+  "task_type": "Multiclass Classification (12 classes)",
+  "has_normal_class": false,
+  "total_images": 1725,
+  "split_totals": {
+    "test": 523,
+    "train": 1202
+  },
+  "class_distribution": [
+    {
+      "Class": "Avulsion fracture",
+      "Train": 98,
+      "Val": 0,
+      "Test": 43,
+      "All (Unsplit)": 0,
+      "Total": 141
+    },
+    {
+      "Class": "Comminuted fracture",
+      "Train": 153,
+      "Val": 0,
+      "Test": 66,
+      "All (Unsplit)": 0,
+      "Total": 219
+    },
+    {
+      "Class": "Compression-Crush fracture",
+      "Train": 105,
+      "Val": 0,
+      "Test": 45,
+      "All (Unsplit)": 0,
+      "Total": 150
+    },
+    {
+      "Class": "Fracture Dislocation",
+      "Train": 111,
+      "Val": 0,
+      "Test": 48,
+      "All (Unsplit)": 0,
+      "Total": 159
+    },
+    {
+      "Class": "Greenstick fracture",
+      "Train": 95,
+      "Val": 0,
+      "Test": 41,
+      "All (Unsplit)": 0,
+      "Total": 136
+    },
+    {
+      "Class": "Hairline Fracture",
+      "Train": 97,
+      "Val": 0,
+      "Test": 42,
+      "All (Unsplit)": 0,
+      "Total": 139
+    },
+    {
+      "Class": "Impacted fracture",
+      "Train": 112,
+      "Val": 0,
+      "Test": 49,
+      "All (Unsplit)": 0,
+      "Total": 161
+    },
+    {
+      "Class": "Intra-articular fracture",
+      "Train": 72,
+      "Val": 0,
+      "Test": 32,
+      "All (Unsplit)": 0,
+      "Total": 104
+    },
+    {
+      "Class": "Longitudinal fracture",
+      "Train": 90,
+      "Val": 0,
+      "Test": 39,
+      "All (Unsplit)": 0,
+      "Total": 129
+    },
+    {
+      "Class": "Oblique fracture",
+      "Train": 86,
+      "Val": 0,
+      "Test": 38,
+      "All (Unsplit)": 0,
+      "Total": 124
+    },
+    {
+      "Class": "Pathological fracture",
+      "Train": 90,
+      "Val": 0,
+      "Test": 39,
+      "All (Unsplit)": 0,
+      "Total": 129
+    },
+    {
+      "Class": "Spiral Fracture",
+      "Train": 93,
+      "Val": 0,
+      "Test": 41,
+      "All (Unsplit)": 0,
+      "Total": 134
+    }
+  ],
+  "min_class_count": 104,
+  "max_class_count": 219,
+  "imbalance_ratio": 2.11,
+  "extensions": {
+    ".jpg": 1039,
+    ".png": 171,
+    ".jpeg": 475,
+    ".gif": 39,
+    ".webp": 1
+  },
+  "color_modes": {
+    "RGB": 1369,
+    "L": 222,
+    "RGBA": 54,
+    "P": 80
+  },
+  "width_stats": {
+    "min": 100,
+    "median": 350,
+    "max": 4430
+  },
+  "height_stats": {
+    "min": 100,
+    "median": 356,
+    "max": 6714
+  },
+  "corrupted_count": 0,
+  "corrupted_files": [],
+  "zero_byte_count": 0,
+  "animated_gif_count": 1,
+  "animated_gifs": [
+    "train\\Oblique fracture\\Foot-Series.gif"
+  ],
+  "dup_groups_count": 134,
+  "extra_dup_files": 167,
+  "within_split_dup_groups": 107,
+  "cross_split_dup_groups": 27,
+  "cross_split_examples": [
+    {
+      "md5": "7c6c8d7a5d",
+      "files": [
+        "test\\Comminuted fracture\\image19.jpeg",
+        "train\\Impacted fracture\\images44.jpg"
+      ],
+      "splits": [
+        "test",
+        "train"
+      ],
+      "classes": [
+        "Comminuted fracture",
+        "Impacted fracture"
+      ]
+    },
+    {
+      "md5": "aa8b5ce0c4",
+      "files": [
+        "test\\Comminuted fracture\\image29.jpeg",
+        "test\\Intra-articular fracture\\image20.jpeg",
+        "train\\Impacted fracture\\image25.jpeg"
+      ],
+      "splits": [
+        "test",
+        "train"
+      ],
+      "classes": [
+        "Comminuted fracture",
+        "Impacted fracture",
+        "Intra-articular fracture"
+      ]
+    },
+    {
+      "md5": "b572d9ffdc",
+      "files": [
+        "test\\Comminuted fracture\\images58.jpg",
+        "train\\Impacted fracture\\images32.jpg"
+      ],
+      "splits": [
+        "test",
+        "train"
+      ],
+      "classes": [
+        "Comminuted fracture",
+        "Impacted fracture"
+      ]
+    },
+    {
+      "md5": "7148cbe57f",
+      "files": [
+        "test\\Comminuted fracture\\images78.jpg",
+        "train\\Longitudinal fracture\\image16.jpeg",
+        "train\\Oblique fracture\\image22.jpeg"
+      ],
+      "splits": [
+        "test",
+        "train"
+      ],
+      "classes": [
+        "Comminuted fracture",
+        "Longitudinal fracture",
+        "Oblique fracture"
+      ]
+    },
+    {
+      "md5": "1cb9273494",
+      "files": [
+        "test\\Comminuted fracture\\images99.jpg",
+        "train\\Impacted fracture\\images42.jpg"
+      ],
+      "splits": [
+        "test",
+        "train"
+      ],
+      "classes": [
+        "Comminuted fracture",
+        "Impacted fracture"
+      ]
+    },
+    {
+      "md5": "a1061bb574",
+      "files": [
+        "test\\Compression-Crush fracture\\image17.jpeg",
+        "train\\Impacted fracture\\images20.jpg"
+      ],
+      "splits": [
+        "test",
+        "train"
+      ],
+      "classes": [
+        "Compression-Crush fracture",
+        "Impacted fracture"
+      ]
+    },
+    {
+      "md5": "174768924f",
+      "files": [
+        "test\\Compression-Crush fracture\\images21.jpg",
+        "train\\Impacted fracture\\images41.jpg"
+      ],
+      "splits": [
+        "test",
+        "train"
+      ],
+      "classes": [
+        "Compression-Crush fracture",
+        "Impacted fracture"
+      ]
+    },
+    {
+      "md5": "b2c9214f05",
+      "files": [
+        "test\\Greenstick fracture\\image.jpeg",
+        "train\\Spiral Fracture\\images17.jpg"
+      ],
+      "splits": [
+        "test",
+        "train"
+      ],
+      "classes": [
+        "Greenstick fracture",
+        "Spiral Fracture"
+      ]
+    },
+    {
+      "md5": "9095f44728",
+      "files": [
+        "test\\Hairline Fracture\\image15.jpeg",
+        "train\\Longitudinal fracture\\images6.jpg"
+      ],
+      "splits": [
+        "test",
+        "train"
+      ],
+      "classes": [
+        "Hairline Fracture",
+        "Longitudinal fracture"
+      ]
+    },
+    {
+      "md5": "430a5a1e2f",
+      "files": [
+        "test\\Hairline Fracture\\image29.jpeg",
+        "train\\Spiral Fracture\\image32.jpeg"
+      ],
+      "splits": [
+        "test",
+        "train"
+      ],
+      "classes": [
+        "Hairline Fracture",
+        "Spiral Fracture"
+      ]
+    }
+  ],
+  "cross_class_dup_groups": 127,
+  "cross_class_examples": [
+    {
+      "md5": "cca2d08bfc",
+      "files": [
+        "test\\Comminuted fracture\\87da0f2547dc990c9ec77ad8fc5203_gallery.JPEG.jpg",
+        "test\\Impacted fracture\\87da0f2547dc990c9ec77ad8fc5203_gallery.JPEG.jpg"
+      ],
+      "classes": [
+        "Comminuted fracture",
+        "Impacted fracture"
+      ]
+    },
+    {
+      "md5": "38c402e977",
+      "files": [
+        "test\\Comminuted fracture\\a509797810ba74_styl-radius.jpg",
+        "test\\Intra-articular fracture\\a509797810ba74_styl-radius.jpg"
+      ],
+      "classes": [
+        "Comminuted fracture",
+        "Intra-articular fracture"
+      ]
+    },
+    {
+      "md5": "8f99ad4284",
+      "files": [
+        "test\\Comminuted fracture\\Figure-5b-Fibula-Fracture-1.png",
+        "test\\Oblique fracture\\Figure-5b-Fibula-Fracture-1.png"
+      ],
+      "classes": [
+        "Comminuted fracture",
+        "Oblique fracture"
+      ]
+    },
+    {
+      "md5": "096512cf88",
+      "files": [
+        "test\\Comminuted fracture\\image15.jpeg",
+        "test\\Impacted fracture\\image15.jpeg"
+      ],
+      "classes": [
+        "Comminuted fracture",
+        "Impacted fracture"
+      ]
+    },
+    {
+      "md5": "7c6c8d7a5d",
+      "files": [
+        "test\\Comminuted fracture\\image19.jpeg",
+        "train\\Impacted fracture\\images44.jpg"
+      ],
+      "classes": [
+        "Comminuted fracture",
+        "Impacted fracture"
+      ]
+    },
+    {
+      "md5": "aa8b5ce0c4",
+      "files": [
+        "test\\Comminuted fracture\\image29.jpeg",
+        "test\\Intra-articular fracture\\image20.jpeg",
+        "train\\Impacted fracture\\image25.jpeg"
+      ],
+      "classes": [
+        "Comminuted fracture",
+        "Impacted fracture",
+        "Intra-articular fracture"
+      ]
+    },
+    {
+      "md5": "5cb8b8744c",
+      "files": [
+        "test\\Comminuted fracture\\images38.jpg",
+        "test\\Impacted fracture\\images29.jpg"
+      ],
+      "classes": [
+        "Comminuted fracture",
+        "Impacted fracture"
+      ]
+    },
+    {
+      "md5": "b572d9ffdc",
+      "files": [
+        "test\\Comminuted fracture\\images58.jpg",
+        "train\\Impacted fracture\\images32.jpg"
+      ],
+      "classes": [
+        "Comminuted fracture",
+        "Impacted fracture"
+      ]
+    },
+    {
+      "md5": "7148cbe57f",
+      "files": [
+        "test\\Comminuted fracture\\images78.jpg",
+        "train\\Longitudinal fracture\\image16.jpeg",
+        "train\\Oblique fracture\\image22.jpeg"
+      ],
+      "classes": [
+        "Comminuted fracture",
+        "Longitudinal fracture",
+        "Oblique fracture"
+      ]
+    },
+    {
+      "md5": "1cb9273494",
+      "files": [
+        "test\\Comminuted fracture\\images99.jpg",
+        "train\\Impacted fracture\\images42.jpg"
+      ],
+      "classes": [
+        "Comminuted fracture",
+        "Impacted fracture"
+      ]
+    }
+  ],
+  "leaked_test_file_count": 30,
+  "patient_id_note": "No structured patient identifiers detected in filenames (appears to be a multi-source web-scraped dataset); strict patient-level grouping is unavailable. Exact MD5 hash grouping is used instead to prevent duplicate leakage."
+}

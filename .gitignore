@@ -1,0 +1,36 @@
+# Python environments & cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Local IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Streamlit secrets (never commit credentials)
+.streamlit/secrets.toml
+
+# Datasets (keep large datasets out of Git)
+Dataset/
+dataset/
+data/
+*.zip
+*.tar.gz
+
+# Temporary outputs / scratch
+outputs/tmp_*
+outputs/uploads/
+*.tmp
+*.log
+
+# Uncomment below if model weights exceed GitHub 100MB limit and are stored in Git LFS / Releases
+# saved_models/*.pt
